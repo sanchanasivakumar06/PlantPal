@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Backgrounds & Surfaces (Pure Dark Aesthetic) -->
+    <color name="bg_black">#000000</color>
+    <color name="surface_dark">#09110C</color>
+    <color name="surface_elevated">#0F1B13</color>
+    <color name="surface_outline">#183422</color>
+
+    <!-- Brand Green Accents -->
+    <color name="primary_green">#1FD15F</color>
+    <color name="bright_accent">#9BFF7A</color>
+    <color name="deep_green">#0A6B38</color>
+    <color name="green_overlay">#261FD15F</color>
+
+    <!-- Typography Colors -->
+    <color name="text_primary">#E6F6EA</color>
+    <color name="text_secondary">#8FAE99</color>
+    <color name="text_hint">#52705C</color>
+
+    <!-- Health Status Colors -->
+    <color name="status_disease">#FF6B6B</color>
+    <color name="status_disease_bg">#29FF6B6B</color>
+    <color name="status_pest">#FFB74D</color>
+    <color name="status_pest_bg">#29FFB74D</color>
+    <color name="status_healthy">#1FD15F</color>
+    <color name="status_healthy_bg">#291FD15F</color>
+
+    <!-- Viewfinder & Overlay -->
+    <color name="viewfinder_scrim">#99000000</color>
+    <color name="viewfinder_bracket">#1FD15F</color>
+    <color name="scan_line">#9BFF7A</color>
+</resources>

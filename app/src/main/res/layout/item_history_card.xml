@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.PlantPal.CardView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?android:attr/selectableItemBackground">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="14dp">
+
+        <ImageView
+            android:id="@+id/ivHistoryThumbnail"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/bg_chip_unselected"
+            android:contentDescription="Scanned Leaf"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_leaf"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvHistoryName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/text_primary"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/tvHistoryConfidence"
+            app:layout_constraintStart_toEndOf="@id/ivHistoryThumbnail"
+            app:layout_constraintTop_toTopOf="@id/ivHistoryThumbnail"
+            tools:text="Tomato Early Blight" />
+
+        <TextView
+            android:id="@+id/tvHistoryConfidence"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/primary_green"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/tvHistoryName"
+            tools:text="92%" />
+
+        <TextView
+            android:id="@+id/tvHistoryTimestamp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/ivHistoryThumbnail"
+            app:layout_constraintTop_toBottomOf="@id/tvHistoryName"
+            tools:text="Oct 18, 2026 • 01:15 PM" />
+
+        <TextView
+            android:id="@+id/tvHistoryWeatherMeta"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/bright_accent"
+            android:textSize="11sp"
+            app:layout_constraintBottom_toBottomOf="@id/ivHistoryThumbnail"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/ivHistoryThumbnail"
+            app:layout_constraintTop_toBottomOf="@id/tvHistoryTimestamp"
+            tools:text="26°C • 58% RH" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

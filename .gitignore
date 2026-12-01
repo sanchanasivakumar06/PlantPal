@@ -1,0 +1,35 @@
+# Gradle & Android Build Outputs
+.gradle/
+build/
+app/build/
+*/build/
+.cxx/
+captures/
+local.properties
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea/caches/
+.idea/workspace.xml
+.idea/deviceManager.xml
+.idea/.name
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Keep only project-level website/PlantPal.apk; ignore generated debug/release APKs elsewhere
+app/**/*.apk
+app/**/*.ap_
+app/**/*.aab
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local tools & OS files
+cloudflared.exe
+*.log
+.DS_Store
+Thumbs.db

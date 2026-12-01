@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">PlantPal</string>
+    <string name="tagline">Smart Leaf Disease &amp; Pest Scanner</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Hello, Grower 🌱</string>
+    <string name="home_subtitle">Protect your plants today</string>
+    <string name="home_scan_button">Scan Leaf Now</string>
+    <string name="home_recent_scans">Recent Scans</string>
+    <string name="home_view_all">View All</string>
+    <string name="home_tip_title">Tip of the Day</string>
+    <string name="home_tip_content">Water near the base in early morning to prevent foliar fungal blights.</string>
+    <string name="weather_loading">Updating local microclimate…</string>
+    <string name="weather_error">Microclimate offline (airplane mode safe)</string>
+    <string name="humidity_risk_high">⚠️ High Humidity Alert (&gt; 80%): Fungal spore risk elevated!</string>
+    <string name="humidity_risk_normal">Humidity normal for plant foliage</string>
+
+    <!-- Scan -->
+    <string name="scan_title">Diagnose Leaf</string>
+    <string name="scan_hint">Center the leaf inside the frame and ensure good lighting</string>
+    <string name="scan_flash_toggle">Toggle Flashlight</string>
+    <string name="scan_gallery_picker">Pick from Gallery</string>
+    <string name="scan_capture">Capture</string>
+    <string name="scan_analyzing">Analyzing leaf biomarkers with TFLite…</string>
+    <string name="scan_blur_warning">Photo is too blurry. Hold device steady and retake.</string>
+    <string name="scan_brightness_warning">Lighting too dim. Please switch on flash or move into light.</string>
+
+    <!-- Results -->
+    <string name="result_title">Diagnosis Result</string>
+    <string name="confidence_label">Confidence Score</string>
+    <string name="top3_predictions">Differential Diagnoses (Top 3)</string>
+    <string name="contagion_alert_title">🚨 Urgent Contagion Warning</string>
+    <string name="contagion_alert_body">This disease spreads rapidly. Isolate this plant immediately and sanitize all pruning shears.</string>
+    <string name="medical_disclaimer">Guidance only. Consult a local agricultural expert for serious outbreaks.</string>
+    <string name="save_to_history">Save to History</string>
+    <string name="view_full_guide">View Treatment Guide</string>
+    <string name="scan_another">Scan Another Leaf</string>
+    <string name="retake_photo">Retake Photo</string>
+    <string name="low_confidence_title">Diagnosis Inconclusive</string>
+    <string name="low_confidence_body">We are not sure about this leaf image (confidence &lt; 60%). Please try capturing closer to the damaged leaf area with even lighting.</string>
+
+    <!-- Guide & Library -->
+    <string name="guide_title">Treatment Guide</string>
+    <string name="tab_symptoms">Symptoms &amp; Causes</string>
+    <string name="tab_treatment">Remedies</string>
+    <string name="section_organic">Organic &amp; Biological Remedies</string>
+    <string name="section_chemical">Conventional / Chemical Measures</string>
+    <string name="section_precautions">Preventive Measures</string>
+    <string name="library_search_hint">Search disease, pest, or crop…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_disease">Diseases</string>
+    <string name="filter_pest">Pests</string>
+    <string name="filter_healthy">Healthy</string>
+
+    <!-- History -->
+    <string name="history_title">Scan History</string>
+    <string name="history_empty">No scans saved yet. Tap \'Scan\' to begin protecting your plants.</string>
+    <string name="item_deleted">Scan deleted from history</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="pref_reminders">Daily Plant Care Reminders</string>
+    <string name="pref_reminders_desc">Receive morning plant inspection reminders via WorkManager</string>
+    <string name="pref_threshold">Confidence Threshold (60%)</string>
+    <string name="pref_units">Temperature Units (°C / °F)</string>
+    <string name="pref_clear_history">Clear All Scan History</string>
+    <string name="pref_about">About PlantPal</string>
+    <string name="pref_about_desc">College Lab Project 24X504 • MobileNetV2 On-Device AI • Open-Meteo Microclimate</string>
+
+    <!-- Permissions -->
+    <string name="camera_permission_required">Camera access is required to photograph plant leaves for instant diagnosis.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="permission_denied_settings">Camera permission is disabled. Please enable it in App Settings.</string>
+</resources>

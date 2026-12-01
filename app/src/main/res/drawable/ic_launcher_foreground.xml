@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.6"
+        android:scaleY="0.6"
+        android:translateX="21.6"
+        android:translateY="21.6">
+        <!-- Outer Circle Ring -->
+        <path
+            android:strokeColor="#1FD15F"
+            android:strokeWidth="7"
+            android:fillColor="#00000000"
+            android:pathData="M 54 10 A 44 44 0 1 0 54 98 A 44 44 0 1 0 54 10" />
+
+        <!-- Center Left Leaf Eye -->
+        <path
+            android:fillColor="#1FD15F"
+            android:pathData="M 53,58 C 36,52 25,38 30,26 C 41,25 56,32 53,58 Z" />
+
+        <!-- Center Right Leaf Eye -->
+        <path
+            android:fillColor="#9BFF7A"
+            android:pathData="M 55,58 C 58,35 71,25 82,26 C 85,40 72,53 55,58 Z" />
+
+        <!-- Smiling Arc -->
+        <path
+            android:strokeColor="#9BFF7A"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:fillColor="#00000000"
+            android:pathData="M 42 76 Q 54 85 66 76" />
+    </group>
+</vector>
